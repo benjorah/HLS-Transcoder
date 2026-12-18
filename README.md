@@ -6,7 +6,7 @@ It pairs with [HLS-VideoPlayer](https://github.com/benjorah/HLS-VideoPlayer), wh
 
 ## What it does
 
-HLS is the format most video sites use for streaming. The video is cut into short pieces, each piece is saved at several qualities, and a playlist file tells the player where to find them. The player then picks a quality to match the viewer's connection.
+HLS is the format most video sites use for streaming. The video is cut into short pieces, each piece is saved at several qualities, and a playlist file tells the player where to find them. The player then picks a quality to match the viewer's connection. This is called adaptive bitrate streaming.
 
 Given a video, this script:
 
